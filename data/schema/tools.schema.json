@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RecompIndex tools",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "name",
+      "consoles",
+      "repo",
+      "licence",
+      "games"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "consoles": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 1
+      },
+      "repo": {
+        "type": "string",
+        "minLength": 1,
+        "format": "uri",
+        "pattern": "^https?://"
+      },
+      "licence": {
+        "type": "string",
+        "minLength": 1
+      },
+      "games": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "description": "A game slug from games.json."
+        },
+        "uniqueItems": true
+      }
+    },
+    "additionalProperties": false
+  }
+}

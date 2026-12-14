@@ -1,0 +1,185 @@
+[
+  {
+    "id": "game_zelda64recomp",
+    "slug": "majoras-mask-pc-port",
+    "name": "Majora's Mask",
+    "original_platform": "Nintendo 64",
+    "kind": "Static recompilation",
+    "genre": "Action-adventure",
+    "licence": "GPL-3.0 (port code only; no game data included)",
+    "files_requirement": "Requires your own files",
+    "last_checked": "2026-12-14",
+    "site_url": "https://recompindex.com/games/majoras-mask-pc-port/",
+    "listed": false,
+    "ports": [
+      {
+        "name": "Zelda 64: Recompiled",
+        "type": "static recomp",
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Linux (x64 and ARM64, plus a Flatpak)",
+          "Steam Deck via the Linux build"
+        ],
+        "repo": "https://github.com/Zelda64Recomp/Zelda64Recomp",
+        "status": "Playable release",
+        "needs_own_files": true,
+        "release": "v1.2.2",
+        "release_date": "2025-08-27"
+      }
+    ]
+  },
+  {
+    "id": "game_unleashedrecomp",
+    "slug": "sonic-unleashed-recompiled",
+    "name": "Sonic Unleashed",
+    "original_platform": "Xbox 360",
+    "kind": "Static recompilation",
+    "genre": "Platformer",
+    "licence": "GPL-3.0 (port code only; no game data included)",
+    "files_requirement": "Requires your own files",
+    "last_checked": "2026-12-14",
+    "site_url": "https://recompindex.com/games/sonic-unleashed-recompiled/",
+    "listed": true,
+    "ports": [
+      {
+        "name": "Unleashed Recompiled",
+        "type": "static recomp",
+        "platforms": [
+          "Windows 10 version 1909 or newer",
+          "Linux via Flatpak"
+        ],
+        "repo": "https://github.com/hedge-dev/UnleashedRecomp",
+        "status": "Playable release",
+        "needs_own_files": true,
+        "release": "v1.0.3",
+        "release_date": "2025-04-03"
+      }
+    ]
+  },
+  {
+    "id": "game_sm64",
+    "slug": "super-mario-64-pc-port",
+    "name": "Super Mario 64",
+    "original_platform": "Nintendo 64",
+    "kind": "Decompilation port",
+    "genre": "3D platformer",
+    "licence": "Port code only; no game data included. You build or install it with assets from your own ROM.",
+    "files_requirement": "Requires your own files",
+    "last_checked": "2026-12-14",
+    "site_url": "https://recompindex.com/games/super-mario-64-pc-port/",
+    "listed": true,
+    "ports": [
+      {
+        "name": "Ghostship",
+        "type": "decomp port",
+        "platforms": [
+          "Windows",
+          "Linux",
+          "macOS",
+          "Android (release files)",
+          "iOS (release files)"
+        ],
+        "repo": "https://github.com/HarbourMasters/Ghostship",
+        "status": "Playable release",
+        "needs_own_files": true,
+        "release": "3.0.0 \"Nautilus Alfa\"",
+        "release_date": "2026-09-07"
+      },
+      {
+        "name": "sm64coopdx",
+        "type": "decomp port",
+        "platforms": [
+          "Windows",
+          "macOS (Apple silicon and Intel)",
+          "Linux",
+          "SteamOS"
+        ],
+        "repo": "https://github.com/coop-deluxe/sm64coopdx",
+        "status": "Playable release",
+        "needs_own_files": true,
+        "release": "v1.5.1",
+        "release_date": "2026-06-01"
+      },
+      {
+        "name": "Ghostship web build",
+        "type": "browser build",
+        "platforms": [
+          "Desktop browser"
+        ],
+        "repo": "https://github.com/HarbourMasters/Ghostship",
+        "status": "Playable with your own ROM",
+        "needs_own_files": true
+      },
+      {
+        "name": "sm64-port",
+        "type": "decomp port",
+        "platforms": [
+          "Windows (MSYS2 MinGW)",
+          "Linux"
+        ],
+        "repo": "https://github.com/sm64-port/sm64-port",
+        "status": "Buildable from source",
+        "needs_own_files": true
+      },
+      {
+        "name": "sm64ex",
+        "type": "decomp port",
+        "platforms": [
+          "Windows",
+          "Linux"
+        ],
+        "repo": "https://github.com/sm64pc/sm64ex",
+        "status": "Buildable from source",
+        "needs_own_files": true
+      }
+    ]
+  },
+  {
+    "id": "game_windwaker",
+    "slug": "wind-waker-pc-port",
+    "name": "The Wind Waker",
+    "original_platform": "GameCube",
+    "kind": "Static recompilation",
+    "genre": "Action-adventure",
+    "licence": "BlueWake: GPL-3.0. Wind Waker HD Recomp: MPL-2.0. Port code only; no game data included.",
+    "files_requirement": "Requires your own files",
+    "last_checked": "2026-12-14",
+    "site_url": "https://recompindex.com/games/wind-waker-pc-port/",
+    "listed": true,
+    "ports": [
+      {
+        "name": "BlueWake",
+        "type": "static recomp",
+        "platforms": [
+          "Windows 10 or 11 (x64)",
+          "Linux x86-64 including Steam Deck",
+          "Mac (build your own)",
+          "iPhone (build your own)",
+          "iPad (build your own)",
+          "Android (build your own)"
+        ],
+        "repo": "https://github.com/chrissotraidis/bluewake",
+        "status": "Experimental release",
+        "needs_own_files": true,
+        "release": "v0.14.0",
+        "release_date": "2026-12-13"
+      },
+      {
+        "name": "Wind Waker HD Recomp",
+        "type": "static recomp",
+        "platforms": [
+          "Windows 10 version 1903 or newer on x86-64",
+          "Windows 11 on ARM64",
+          "Linux on x86-64 or ARM64 including Steam Deck",
+          "macOS 14 or newer on Apple silicon"
+        ],
+        "repo": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp",
+        "status": "Playable release",
+        "needs_own_files": true,
+        "release": "v0.6.2",
+        "release_date": "2026-12-10"
+      }
+    ]
+  }
+]

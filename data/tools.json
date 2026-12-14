@@ -1,0 +1,42 @@
+[
+  {
+    "name": "N64: Recompiled",
+    "consoles": [
+      "Nintendo 64"
+    ],
+    "repo": "https://github.com/N64Recomp/N64Recomp",
+    "licence": "MIT",
+    "games": [
+      "majoras-mask-pc-port"
+    ]
+  },
+  {
+    "name": "PS2Recomp",
+    "consoles": [
+      "PlayStation 2"
+    ],
+    "repo": "https://github.com/ran-j/PS2Recomp",
+    "licence": "GPL-3.0",
+    "games": []
+  },
+  {
+    "name": "ReXGlue SDK",
+    "consoles": [
+      "Xbox 360"
+    ],
+    "repo": "https://github.com/rexglue/rexglue-sdk",
+    "licence": "See repository",
+    "games": []
+  },
+  {
+    "name": "XenonRecomp",
+    "consoles": [
+      "Xbox 360"
+    ],
+    "repo": "https://github.com/hedge-dev/XenonRecomp",
+    "licence": "MIT",
+    "games": [
+      "sonic-unleashed-recompiled"
+    ]
+  }
+]

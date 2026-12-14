@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RecompIndex games",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "slug",
+      "name",
+      "original_platform",
+      "kind",
+      "genre",
+      "licence",
+      "files_requirement",
+      "last_checked",
+      "site_url",
+      "listed",
+      "ports"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "slug": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "original_platform": {
+        "type": "string",
+        "minLength": 1
+      },
+      "kind": {
+        "type": "string",
+        "minLength": 1
+      },
+      "genre": {
+        "type": "string",
+        "minLength": 1
+      },
+      "licence": {
+        "type": "string",
+        "minLength": 1
+      },
+      "files_requirement": {
+        "type": "string",
+        "minLength": 1
+      },
+      "last_checked": {
+        "type": "string",
+        "minLength": 1,
+        "format": "date"
+      },
+      "site_url": {
+        "type": "string",
+        "minLength": 1,
+        "format": "uri",
+        "pattern": "^https?://"
+      },
+      "listed": {
+        "type": "boolean"
+      },
+      "ports": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "name",
+            "type",
+            "platforms",
+            "repo",
+            "status",
+            "needs_own_files"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "minLength": 1,
+              "enum": [
+                "static recomp",
+                "decomp port",
+                "source port",
+                "browser build"
+              ]
+            },
+            "platforms": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1
+            },
+            "repo": {
+              "type": "string",
+              "minLength": 1,
+              "format": "uri",
+              "pattern": "^https?://"
+            },
+            "status": {
+              "type": "string",
+              "minLength": 1
+            },
+            "needs_own_files": {
+              "type": "boolean"
+            },
+            "release": {
+              "type": "string",
+              "minLength": 1
+            },
+            "release_date": {
+              "type": "string",
+              "minLength": 1,
+              "format": "date"
+            }
+          },
+          "additionalProperties": false,
+          "dependentRequired": {
+            "release_date": [
+              "release"
+            ]
+          }
+        },
+        "minItems": 1
+      }
+    },
+    "additionalProperties": false
+  }
+}

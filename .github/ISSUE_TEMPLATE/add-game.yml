@@ -1,0 +1,45 @@
+name: Add a game or port
+description: Propose a recompiled game or a new port of a game already listed.
+title: "Add game or port: "
+body:
+  - type: input
+    id: game
+    attributes:
+      label: Game and original platform
+      placeholder: Game name (original console)
+    validations:
+      required: true
+  - type: input
+    id: project
+    attributes:
+      label: Port or project name
+    validations:
+      required: true
+  - type: input
+    id: upstream
+    attributes:
+      label: Upstream source repository
+      placeholder: https://github.com/owner/project
+    validations:
+      required: true
+  - type: textarea
+    id: release
+    attributes:
+      label: Latest release
+      description: Include the tag, date, and official release page if available. If there is no release, describe availability from source.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Port details
+      description: Include the port type, supported platforms, status, and whether users need their own game files. Link to any project documentation that supports these details.
+    validations:
+      required: true
+  - type: checkboxes
+    id: link-rules
+    attributes:
+      label: Link rules
+      options:
+        - label: I linked only to source code or official project pages and included no ROM, ISO, asset, or commercial build downloads.
+          required: true
